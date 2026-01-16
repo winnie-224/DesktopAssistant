@@ -1,0 +1,20 @@
+{
+  "PackName": "Power Settings Pack",
+  "Version": "1.0",
+  "Commands": [
+    {
+      "Trigger": "sleep timer",
+      "Uri": "ms-settings:power-sleep",
+      "Guidance": "Adjust screen and sleep timings.",
+      "IsEnabled": true,
+      "Keywords": [ "sleep", "screen off", "timeout" ]
+    },
+    {
+      "Trigger": "battery saver",
+      "Uri": "ms-settings:batterysaver",
+      "Guidance": "Enable battery saver mode.",
+      "IsEnabled": true,
+      "Keywords": [ "battery", "power saving" ]
+    }
+  ]
+}

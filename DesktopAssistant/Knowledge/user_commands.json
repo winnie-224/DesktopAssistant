@@ -1,0 +1,7 @@
+{
+  "Trigger": "night light",
+  "Uri": "ms-settings:nightlight",
+  "Guidance": "Reduce blue light at night.",
+  "IsEnabled": true,
+  "Keywords": [ "blue light", "eye strain", "night mode" ]
+}
